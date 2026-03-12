@@ -1,0 +1,18 @@
+{
+  "name": "governance-agent",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Governance Agent — TIME Protocol on Celo · ERC-8004 · Hackathon V2",
+  "scripts": {
+    "install:all": "npm install --prefix contracts && npm install --prefix frontend",
+    "dev": "npm run dev --prefix frontend",
+    "deploy:sepolia": "npm run deploy:sepolia --prefix contracts",
+    "deploy:alfajores": "npm run deploy:alfajores --prefix contracts",
+    "register:erc8004": "npm run register:erc8004 --prefix contracts",
+    "build": "npm run build --prefix frontend"
+  },
+  "workspaces": [
+    "contracts",
+    "frontend"
+  ]
+}
