@@ -24,7 +24,7 @@ The **Governance Agent** shows you — in real time, at your location — who go
 
 ## Demo
 
-**Live:** [governance-agent.vercel.app](https://governance-agent.vercel.app)
+**Live:** [governance-agent.app](https://???)
 
 **Video:** [Watch 2-min demo]()
 
