@@ -1,6 +1,6 @@
 # Governance Agent 🏛️⛓️
 
-**Celo Hackathon V2: Build Agents for the Real World**
+**Agents for the Real World**
 
 > *"Who governs you, right now? Two numbers. One primitive. TIME."*
 
